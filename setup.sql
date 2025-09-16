@@ -4,6 +4,8 @@
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
 -- 2. Crear la Tabla de Usuarios
+-- Se utiliza DROP TABLE IF EXISTS para asegurar que el script se pueda re-ejecutar.
+DROP TABLE IF EXISTS usuarios;
 CREATE TABLE usuarios (
     id SERIAL PRIMARY KEY,
     numero_documento VARCHAR(20) UNIQUE NOT NULL,

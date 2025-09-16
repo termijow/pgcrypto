@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import db from '../../../db';
 
 export async function POST(request) {
+  console.log('Valor de PG_USER:', process.env.PG_USER);
   const { usuario, password } = await request.json();
 
   try {
